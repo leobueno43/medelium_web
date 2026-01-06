@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tableau de bord administrateur Médélium">
+    <title>Dashboard Admin | Médélium</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER STYLE HYTALE -->
+    <header id="header">
+        <!-- Top bar avec DÉCONNEXION -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="auth-links">
+                    <a href="php/logout.php" style="color: #ef4444;">DÉCONNEXION</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation principale -->
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo_medelium.png" alt="Médélium" class="logo-img">
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="dashboard.html" class="active">DASHBOARD</a></li>
+                    <li><a href="#chroniques-section">CHRONIQUES</a></li>
+                    <li><a href="#users-section">UTILISATEURS</a></li>
+                    <li><a href="#settings-section">PARAMÈTRES</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="index.html" class="btn-cta">VOIR LE SITE</a>
+                </div>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section style="padding-top: 120px; min-height: 100vh;">
+        <div class="container">
+            <div class="dashboard-welcome">
+                <h1>Tableau de Bord</h1>
+                <p class="text-secondary">Bienvenue <span id="adminName">Administrateur</span></p>
+            </div>
+
+            <!-- Stats Overview -->
+            <div class="grid grid-3 mb-3">
+                <div class="card">
+                    <h3 class="text-blue">📰 Chroniques</h3>
+                    <div class="stat-number">12</div>
+                    <p class="text-muted">Articles publiés</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-gold">👥 Utilisateurs</h3>
+                    <div class="stat-number">156</div>
+                    <p class="text-muted">Comptes enregistrés</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-blue">🎮 En ligne</h3>
+                    <div class="stat-number">24</div>
+                    <p class="text-muted">Joueurs connectés</p>
+                </div>
+            </div>
+
+            <!-- Gestion des Chroniques -->
+            <div id="chroniques-section" class="card mb-3">
+                <div class="dashboard-section-header">
+                    <h2>Gestion des Chroniques</h2>
+                    <button class="btn btn-primary" onclick="showAddChronicle()">+ Nouvelle Chronique</button>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Titre</th>
+                                <th>Date</th>
+                                <th>Auteur</th>
+                                <th>Statut</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="chroniclesTable">
+                            <tr>
+                                <td>Le Traité de Luminis</td>
+                                <td>15/12/2025</td>
+                                <td>Admin</td>
+                                <td><span class="badge badge-success">Publié</span></td>
+                                <td>
+                                    <button class="btn-icon" onclick="editChronicle(1)">✏️</button>
+                                    <button class="btn-icon" onclick="deleteChronicle(1)">🗑️</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Découverte du Sanctuaire Oublié</td>
+                                <td>08/12/2025</td>
+                                <td>Admin</td>
+                                <td><span class="badge badge-success">Publié</span></td>
+                                <td>
+                                    <button class="btn-icon" onclick="editChronicle(2)">✏️</button>
+                                    <button class="btn-icon" onclick="deleteChronicle(2)">🗑️</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>L'Assemblée des Sceaux</td>
+                                <td>01/12/2025</td>
+                                <td>Admin</td>
+                                <td><span class="badge badge-warning">Brouillon</span></td>
+                                <td>
+                                    <button class="btn-icon" onclick="editChronicle(3)">✏️</button>
+                                    <button class="btn-icon" onclick="deleteChronicle(3)">🗑️</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Gestion des Utilisateurs -->
+            <div id="users-section" class="card mb-3">
+                <div class="dashboard-section-header">
+                    <h2>Utilisateurs Récents</h2>
+                    <button class="btn btn-secondary" onclick="showAllUsers()">Voir tous</button>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Pseudo</th>
+                                <th>Email</th>
+                                <th>Rôle</th>
+                                <th>Inscription</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="usersTable">
+                            <tr>
+                                <td>AdminTest</td>
+                                <td>admin@medelium.fr</td>
+                                <td><span class="badge badge-admin">Admin</span></td>
+                                <td>20/12/2025</td>
+                                <td>
+                                    <button class="btn-icon" onclick="editUser(1)">✏️</button>
+                                    <button class="btn-icon" onclick="deleteUser(1)">🗑️</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Paramètres Serveur -->
+            <div id="settings-section" class="card">
+                <h2>Paramètres du Serveur</h2>
+                <form class="settings-form">
+                    <div class="form-group">
+                        <label>IP Serveur</label>
+                        <input type="text" value="play.medelium.fr" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label>Version Minecraft</label>
+                        <input type="text" value="1.20.1" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre de slots</label>
+                        <input type="number" value="100" class="form-input">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Sauvegarder</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Vérifier l'authentification
+        async function checkAuth() {
+            try {
+                const response = await fetch('php/auth.php');
+                const result = await response.json();
+                
+                if (!result.authenticated || result.role !== 'admin') {
+                    window.location.href = 'login.html';
+                    return;
+                }
+                
+                document.getElementById('adminName').textContent = result.username;
+            } catch (error) {
+                window.location.href = 'login.html';
+            }
+        }
+
+        // Fonctions de gestion
+        function showAddChronicle() {
+            alert('Fonction "Ajouter une chronique" - À implémenter');
+        }
+
+        function editChronicle(id) {
+            alert('Éditer chronique #' + id);
+        }
+
+        function deleteChronicle(id) {
+            if (confirm('Supprimer cette chronique ?')) {
+                alert('Chronique #' + id + ' supprimée');
+            }
+        }
+
+        function showAllUsers() {
+            alert('Afficher tous les utilisateurs');
+        }
+
+        function editUser(id) {
+            alert('Éditer utilisateur #' + id);
+        }
+
+        function deleteUser(id) {
+            if (confirm('Supprimer cet utilisateur ?')) {
+                alert('Utilisateur #' + id + ' supprimé');
+            }
+        }
+
+        // Vérifier auth au chargement
+        checkAuth();
+    </script>
+</body>
+</html>

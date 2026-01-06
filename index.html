@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Médélium - MMO RP immersif. Rejoignez un monde persistant, noble et mystique.">
+    <title>Médélium - Accueil | MMO RP Immersif</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER STYLE HYTALE -->
+    <header id="header">
+        <!-- Top bar LOGIN | REGISTER -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation principale -->
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo_medelium.png" alt="Médélium" class="logo-img">
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">HOME</a></li>
+                    <li><a href="chroniques.html">CHRONIQUES</a></li>
+                    <li><a href="monde.html">MONDE</a></li>
+                    <li><a href="regles.html">LE SERVEUR</a></li>
+                    <li><a href="communaute.html">COMMUNAUTÉ</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="commencer.html" class="btn-cta">REJOINDRE</a>
+                </div>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <div class="hero-logo">
+                <img src="assets/images/logo_medelium.png" alt="Médélium Logo" class="hero-logo-img">
+            </div>
+            <h1>Médélium</h1>
+            <p class="tagline">Un monde persistant où votre serment forge les chroniques</p>
+            <div class="hero-cta">
+                <a href="commencer.html" class="btn btn-primary btn-large">Rejoindre l'Aventure</a>
+                <a href="monde.html" class="btn btn-secondary btn-large">Découvrir le Monde</a>
+            </div>
+            
+            <!-- Status Bar -->
+            <div class="status-bar">
+                <div class="status-item">
+                    <div class="status-label">Statut</div>
+                    <div class="status-value status-online">En ligne</div>
+                </div>
+                <div class="status-item">
+                    <div class="status-label">Joueurs</div>
+                    <div class="status-value">24/100</div>
+                </div>
+                <div class="status-item">
+                    <div class="status-label">Version</div>
+                    <div class="status-value">1.20.1</div>
+                </div>
+                <div class="status-item">
+                    <div class="status-label">IP Serveur</div>
+                    <div class="status-value" style="cursor: pointer;" onclick="copyIP()">play.medelium.fr</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PILIERS RP -->
+    <section class="section-pattern section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="text-center">Les Piliers de Médélium</h2>
+                <p class="text-center text-secondary mb-3">Quatre fondements qui définissent notre monde</p>
+            </div>
+            
+            <div class="grid grid-2">
+                <div class="card scroll-reveal">
+                    <h3>⚔️ Immersion Totale</h3>
+                    <p>Un roleplay exigeant où chaque action compte. Incarnez votre personnage dans un monde vivant, régi par des lois anciennes et des traditions sacrées.</p>
+                </div>
+                
+                <div class="card scroll-reveal">
+                    <h3>🏛️ Politique & Diplomatie</h3>
+                    <p>Rejoignez les grandes nations, formez des alliances, participez aux conseils. Votre influence façonne l'équilibre du pouvoir.</p>
+                </div>
+                
+                <div class="card scroll-reveal">
+                    <h3>✨ Magie Arcanique</h3>
+                    <p>Découvrez les secrets des anciens sceaux, maîtrisez les arts mystiques et explorez les sanctuaires oubliés de l'Aether.</p>
+                </div>
+                
+                <div class="card scroll-reveal">
+                    <h3>📜 Chroniques Vivantes</h3>
+                    <p>Vos actions sont inscrites dans l'histoire. Participez à des événements épiques qui transforment le destin de Médélium.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DÉCOUVRIR LE MONDE -->
+    <section class="section-highlight">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="text-center">Explorez les Royaumes</h2>
+                <p class="text-center text-secondary mb-3">Cinq nations, une destinée commune</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="card scroll-reveal">
+                    <h3 class="text-gold">L'Empire d'Astralis</h3>
+                    <p>Bastion de l'ordre et de la lumière, gardien des anciennes lois. Leur légion dorée veille sur les territoires sacrés.</p>
+                    <a href="monde.html#astralis" class="btn btn-ghost mt-2">En savoir plus</a>
+                </div>
+                
+                <div class="card scroll-reveal">
+                    <h3 class="text-blue">La Confédération de Noctéra</h3>
+                    <p>Maîtres des ombres et des secrets, les érudits de Noctéra scrutent les mystères de l'Abysse et de la magie ancienne.</p>
+                    <a href="monde.html#noctera" class="btn btn-ghost mt-2">En savoir plus</a>
+                </div>
+                
+                <div class="card scroll-reveal">
+                    <h3 class="text-gold">Le Royaume de Sylvandis</h3>
+                    <p>Gardiens des forêts millénaires, en harmonie avec les esprits de la nature. Leurs archers protègent les frontières verdoyantes.</p>
+                    <a href="monde.html#sylvandis" class="btn btn-ghost mt-2">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DERNIÈRES CHRONIQUES -->
+    <section class="section-pattern section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="text-center">Dernières Chroniques</h2>
+                <p class="text-center text-secondary mb-3">Les événements qui façonnent notre monde</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="card scroll-reveal">
+                    <div class="status-label mb-1">15 Décembre 2025</div>
+                    <h3>Le Traité de Luminis</h3>
+                    <p>Les émissaires d'Astralis et de Sylvandis ont signé un accord historique, mettant fin à trois décennies de tensions frontalières...</p>
+                    <a href="chroniques.html#traite-luminis">Lire la suite →</a>
+                </div>
+                
+                <div class="card scroll-reveal">
+                    <div class="status-label mb-1">8 Décembre 2025</div>
+                    <h3>Découverte du Sanctuaire Oublié</h3>
+                    <p>Une expédition menée par l'Ordre des Chercheurs a mis au jour un ancien temple dans les Monts Brumeux, révélant des inscriptions...</p>
+                    <a href="chroniques.html#sanctuaire">Lire la suite →</a>
+                </div>
+                
+                <div class="card scroll-reveal">
+                    <div class="status-label mb-1">1er Décembre 2025</div>
+                    <h3>L'Assemblée des Sceaux</h3>
+                    <p>Pour la première fois depuis l'Ère des Fondateurs, les cinq nations se réunissent au Grand Conclave pour discuter de la menace...</p>
+                    <a href="chroniques.html#assemblee">Lire la suite →</a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <a href="chroniques.html" class="btn btn-secondary">Voir toutes les chroniques</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- REJOINDRE -->
+    <section class="section-cta">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Prêt à Prêter Serment ?</h2>
+                <p class="mb-3">Rejoignez la communauté et commencez votre aventure en quatre étapes simples.</p>
+                
+                <div class="grid grid-2 text-center mb-3">
+                    <div>
+                        <h3 class="text-blue">1. Discord</h3>
+                        <p>Rejoignez notre communauté et présentez-vous</p>
+                    </div>
+                    <div>
+                        <h3 class="text-blue">2. Candidature</h3>
+                        <p>Créez votre fiche personnage</p>
+                    </div>
+                    <div>
+                        <h3 class="text-blue">3. Validation</h3>
+                        <p>Attendez l'approbation du staff</p>
+                    </div>
+                    <div>
+                        <h3 class="text-blue">4. Aventure</h3>
+                        <p>Connectez-vous et vivez votre histoire</p>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <a href="https://discord.gg/medelium" class="btn btn-primary btn-large" target="_blank">Rejoindre Discord</a>
+                    <a href="commencer.html" class="btn btn-secondary btn-large">Guide complet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="monde.html">Monde</a></li>
+                        <li><a href="chroniques.html">Chroniques</a></li>
+                        <li><a href="regles.html">Règles RP</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Communauté</h4>
+                    <ul>
+                        <li><a href="https://discord.gg/medelium" target="_blank">Discord</a></li>
+                        <li><a href="communaute.html">Événements</a></li>
+                        <li><a href="commencer.html">Candidater</a></li>
+                        <li><a href="#">Wiki (bientôt)</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Serveur: play.medelium.fr</a></li>
+                        <li><a href="#">Version: 1.20.1</a></li>
+                        <li><a href="#">Statut: En ligne</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">CGU</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Médélium. Tous droits réservés. | Serveur Minecraft RP non affilié à Mojang Studios.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

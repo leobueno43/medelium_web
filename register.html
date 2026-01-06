@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Créer votre compte Médélium">
+    <title>Inscription | Médélium</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER STYLE HYTALE -->
+    <header id="header">
+        <!-- Top bar LOGIN | REGISTER -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation principale -->
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo_medelium.png" alt="Médélium" class="logo-img">
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="chroniques.html">CHRONIQUES</a></li>
+                    <li><a href="monde.html">MONDE</a></li>
+                    <li><a href="regles.html">LE SERVEUR</a></li>
+                    <li><a href="communaute.html">COMMUNAUTÉ</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="commencer.html" class="btn-cta">REJOINDRE</a>
+                </div>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 100vh; padding: 120px 0;">
+        <div class="hero-content">
+            <div class="login-container">
+                <div class="login-header">
+                    <h1>Créer un compte</h1>
+                    <p class="tagline">Rejoignez la communauté Médélium</p>
+                </div>
+
+                <div id="message" class="message" style="display: none;"></div>
+
+                <form id="registerForm" class="auth-form" method="POST" action="php/register.php">
+                    <div class="form-group">
+                        <label for="username">
+                            <span>👤</span> Pseudo
+                        </label>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            name="username" 
+                            placeholder="VotrePseudo"
+                            required
+                            minlength="3"
+                        >
+                        <small class="form-hint">Minimum 3 caractères</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">
+                            <span>📧</span> Email
+                        </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="votre.email@exemple.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">
+                            <span>🔒</span> Mot de passe
+                        </label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            placeholder="••••••••"
+                            required
+                            minlength="6"
+                        >
+                        <small class="form-hint">Minimum 6 caractères</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password_confirm">
+                            <span>🔒</span> Confirmer le mot de passe
+                        </label>
+                        <input 
+                            type="password" 
+                            id="password_confirm" 
+                            name="password_confirm" 
+                            placeholder="••••••••"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="terms" id="terms" required>
+                            <span>J'accepte les <a href="#">conditions d'utilisation</a></span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large btn-full">
+                        Créer mon compte
+                    </button>
+                </form>
+
+                <div class="auth-divider">
+                    <span>ou</span>
+                </div>
+
+                <div class="auth-alt">
+                    <p>Vous avez déjà un compte ?</p>
+                    <a href="login.html" class="btn btn-secondary btn-large">Se connecter</a>
+                </div>
+
+                <div class="auth-footer">
+                    <a href="index.html" class="link-muted">← Retour à l'accueil</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(e.target);
+            const messageDiv = document.getElementById('message');
+            
+            // Vérifier que les mots de passe correspondent
+            const password = formData.get('password');
+            const passwordConfirm = formData.get('password_confirm');
+            
+            if (password !== passwordConfirm) {
+                messageDiv.className = 'message message-error';
+                messageDiv.textContent = 'Les mots de passe ne correspondent pas';
+                messageDiv.style.display = 'block';
+                return;
+            }
+            
+            try {
+                const response = await fetch('php/register.php', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    messageDiv.className = 'message message-success';
+                    messageDiv.textContent = result.message;
+                    messageDiv.style.display = 'block';
+                    
+                    setTimeout(() => {
+                        window.location.href = 'login.html';
+                    }, 2000);
+                } else {
+                    messageDiv.className = 'message message-error';
+                    messageDiv.textContent = result.message;
+                    messageDiv.style.display = 'block';
+                }
+            } catch (error) {
+                messageDiv.className = 'message message-error';
+                messageDiv.textContent = 'Erreur de connexion au serveur';
+                messageDiv.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

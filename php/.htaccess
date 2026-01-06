@@ -1,0 +1,39 @@
+# ========================================
+# MÉDÉLIUM - Configuration Apache
+# ========================================
+
+# Bloquer l'accès direct au fichier de configuration
+<Files "config.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Autoriser seulement POST pour login/register
+<Files "login.php">
+    <LimitExcept POST>
+        Order allow,deny
+        Deny from all
+    </LimitExcept>
+</Files>
+
+<Files "register.php">
+    <LimitExcept POST>
+        Order allow,deny
+        Deny from all
+    </LimitExcept>
+</Files>
+
+# Empêcher l'affichage des erreurs PHP
+php_flag display_errors off
+php_flag display_startup_errors off
+
+# Limiter la taille des uploads
+php_value upload_max_filesize 5M
+php_value post_max_size 6M
+
+# Sécurité headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>

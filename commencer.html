@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guide pour rejoindre et commencer sur Médélium.">
+    <title>Commencer | Médélium</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER STYLE HYTALE -->
+    <header id="header">
+        <!-- Top bar LOGIN | REGISTER -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="auth-links">
+                    <a href="login.html">LOGIN</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation principale -->
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo_medelium.png" alt="Médélium" class="logo-img">
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="chroniques.html">CHRONIQUES</a></li>
+                    <li><a href="monde.html">MONDE</a></li>
+                    <li><a href="regles.html">LE SERVEUR</a></li>
+                    <li><a href="communaute.html">COMMUNAUTÉ</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="commencer.html" class="btn-cta active">REJOINDRE</a>
+                </div>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-content">
+            <h1>Commencer Votre Aventure</h1>
+            <p class="tagline">Quatre étapes vers l'immersion</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="text-center mb-3">Le Processus d'Inscription</h2>
+
+            <div class="card mb-3 scroll-reveal">
+                <h2 class="text-gold">Étape 1 : Rejoindre Discord</h2>
+                <p>Notre communauté se retrouve sur Discord pour discuter, s'organiser et partager des moments hors-jeu.</p>
+                <p><strong>Ce qu'il faut faire :</strong></p>
+                <ul style="color: var(--text-secondary); margin-left: 2rem; line-height: 2;">
+                    <li>Rejoindre le serveur Discord</li>
+                    <li>Lire le règlement dans <span class="text-blue">#règlement</span></li>
+                    <li>Se présenter dans <span class="text-blue">#présentations</span></li>
+                    <li>Poser vos questions dans <span class="text-blue">#questions</span></li>
+                </ul>
+                <a href="https://discord.gg/medelium" class="btn btn-secondary mt-2" target="_blank">Rejoindre Discord</a>
+            </div>
+
+            <div class="card mb-3 scroll-reveal">
+                <h2 class="text-blue">Étape 2 : Créer Votre Fiche Personnage</h2>
+                <p>Le cœur du roleplay : votre personnage. Prenez le temps de créer un background cohérent et intéressant.</p>
+                <p><strong>Informations requises :</strong></p>
+                <ul style="color: var(--text-secondary); margin-left: 2rem; line-height: 2;">
+                    <li><strong>Nom & Prénom :</strong> Adapté à l'univers médiéval-fantasy</li>
+                    <li><strong>Âge :</strong> 18+ ans (cohérent avec l'univers)</li>
+                    <li><strong>Origine :</strong> Quelle nation ? Quelle ville ?</li>
+                    <li><strong>Physique :</strong> Apparence, signes distinctifs</li>
+                    <li><strong>Métier :</strong> Forgeron, marchand, soldat, mage ?</li>
+                    <li><strong>Background :</strong> Son histoire, motivations, objectifs (min. 15 lignes)</li>
+                    <li><strong>Traits de caractère :</strong> Qualités et défauts</li>
+                </ul>
+                <p class="mt-2"><strong>⚠️ Important :</strong> Pas de personnages tout-puissants, dieux, ou anachroniques. Consultez les <a href="regles.html">règles RP</a>.</p>
+            </div>
+
+            <div class="card mb-3 scroll-reveal">
+                <h2 class="text-gold">Étape 3 : Soumettre Votre Candidature</h2>
+                <p>Une fois votre fiche rédigée, postez-la dans le channel dédié sur Discord.</p>
+                <p><strong>Processus de validation :</strong></p>
+                <ul style="color: var(--text-secondary); margin-left: 2rem; line-height: 2;">
+                    <li>Postez dans <span class="text-blue">#candidatures</span></li>
+                    <li>L'équipe examine votre fiche (délai : 24-72h)</li>
+                    <li>Vous recevrez un retour : accepté, modifications demandées, ou refusé</li>
+                    <li>Si accepté, vous recevez l'accès whitelist au serveur</li>
+                </ul>
+                <p class="mt-2"><strong>💡 Conseils :</strong> Soignez l'orthographe, soyez original mais cohérent, montrez votre motivation !</p>
+            </div>
+
+            <div class="card mb-3 scroll-reveal">
+                <h2 class="text-blue">Étape 4 : Se Connecter & Jouer</h2>
+                <p>Félicitations ! Vous êtes accepté. Il est temps de découvrir Médélium en jeu.</p>
+                <p><strong>Informations de connexion :</strong></p>
+                <div class="status-bar mt-2 mb-2">
+                    <div class="status-item">
+                        <div class="status-label">IP Serveur</div>
+                        <div class="status-value" style="cursor: pointer;" onclick="copyIP()">play.medelium.fr</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-label">Version</div>
+                        <div class="status-value">1.20.1</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-label">Mods requis</div>
+                        <div class="status-value">Aucun</div>
+                    </div>
+                </div>
+                <p><strong>Premiers pas en jeu :</strong></p>
+                <ul style="color: var(--text-secondary); margin-left: 2rem; line-height: 2;">
+                    <li>Spawn au Sanctuaire Éternel (zone neutre)</li>
+                    <li>Lisez les panneaux d'information</li>
+                    <li>Rejoignez votre nation ou explorez</li>
+                    <li>Présentez-vous en RP aux autres joueurs</li>
+                    <li>Participez à la vie du serveur !</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pattern">
+        <div class="container">
+            <h2 class="text-center">Modèle de Fiche Personnage</h2>
+            <p class="text-center text-secondary mb-3">Utilisez ce template pour votre candidature</p>
+
+            <div class="card scroll-reveal" style="max-width: 900px; margin: 0 auto;">
+                <pre style="background: var(--deep-navy); padding: 1.5rem; border-radius: 8px; overflow-x: auto; color: var(--text-secondary); line-height: 1.8;">
+<span style="color: var(--ancient-gold);">═══════════════════════════════════════
+    FICHE PERSONNAGE - MÉDÉLIUM
+═══════════════════════════════════════</span>
+
+<span style="color: var(--mystic-blue);">【 IDENTITÉ 】</span>
+Nom & Prénom : 
+Âge : 
+Sexe : 
+Race : (Humain, Elfe, Nain, etc.)
+Origine : (Nation, ville)
+
+<span style="color: var(--mystic-blue);">【 PHYSIQUE 】</span>
+Taille : 
+Corpulence : 
+Cheveux : 
+Yeux : 
+Signes distinctifs : 
+
+<span style="color: var(--mystic-blue);">【 PROFIL 】</span>
+Métier : 
+Compétences : 
+Traits de caractère : 
+Forces : 
+Faiblesses : 
+
+<span style="color: var(--mystic-blue);">【 BACKGROUND 】</span>
+(Minimum 15 lignes)
+Histoire de votre personnage, son enfance, 
+ses motivations, ce qui l'a amené à Médélium,
+ses objectifs, ses secrets...
+
+<span style="color: var(--mystic-blue);">【 INFORMATIONS HRP 】</span>
+Pseudo Discord : 
+Âge HRP : 
+Expérience RP : 
+Comment avez-vous connu Médélium ? 
+</pre>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="text-center">FAQ - Questions Fréquentes</h2>
+
+            <div class="grid grid-2">
+                <div class="card scroll-reveal">
+                    <h3 class="text-blue">Combien de temps pour être accepté ?</h3>
+                    <p>Entre 24 et 72 heures en général. Parfois plus si nous avons beaucoup de candidatures.</p>
+                </div>
+
+                <div class="card scroll-reveal">
+                    <h3 class="text-blue">Peut-on avoir plusieurs personnages ?</h3>
+                    <p>Oui, après 1 mois d'activité sur votre premier personnage, vous pouvez créer un second.</p>
+                </div>
+
+                <div class="card scroll-reveal">
+                    <h3 class="text-blue">Y a-t-il un âge minimum ?</h3>
+                    <p>Oui, 16 ans minimum HRP. Le serveur vise une communauté mature.</p>
+                </div>
+
+                <div class="card scroll-reveal">
+                    <h3 class="text-blue">Des mods sont-ils requis ?</h3>
+                    <p>Non, le serveur est Vanilla. Certains mods optionnels (shaders, minimap) sont autorisés.</p>
+                </div>
+
+                <div class="card scroll-reveal">
+                    <h3 class="text-blue">Que faire si je suis refusé ?</h3>
+                    <p>Vous recevrez un feedback. Corrigez les points mentionnés et resoumettez votre fiche.</p>
+                </div>
+
+                <div class="card scroll-reveal">
+                    <h3 class="text-blue">Le serveur est-il actif 24/7 ?</h3>
+                    <p>Oui, le serveur est en ligne en permanence. Les événements majeurs sont planifiés.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pattern">
+        <div class="container text-center">
+            <h2>Prêt à Rejoindre Médélium ?</h2>
+            <p class="text-secondary mb-3">La communauté vous attend</p>
+            <div class="hero-cta">
+                <a href="https://discord.gg/medelium" class="btn btn-primary" target="_blank">Rejoindre Discord</a>
+                <a href="regles.html" class="btn btn-ghost">Lire les Règles</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="monde.html">Monde</a></li>
+                        <li><a href="chroniques.html">Chroniques</a></li>
+                        <li><a href="regles.html">Règles RP</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Communauté</h4>
+                    <ul>
+                        <li><a href="https://discord.gg/medelium" target="_blank">Discord</a></li>
+                        <li><a href="communaute.html">Événements</a></li>
+                        <li><a href="commencer.html">Candidater</a></li>
+                        <li><a href="#">Wiki (bientôt)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Serveur: play.medelium.fr</a></li>
+                        <li><a href="#">Version: 1.20.1</a></li>
+                        <li><a href="#">Statut: En ligne</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">CGU</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Médélium. Tous droits réservés. | Serveur Minecraft RP non affilié à Mojang Studios.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
